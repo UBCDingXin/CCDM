@@ -13,9 +13,9 @@ If you use this code, please cite
           author={Ding, Xin and Chen, Yun and Zhang, Sen and Zhang, Kao and Chen, Nenglun and Cao, Peibei and Wang, Yongwei and Wu, Fei},
           journal={IEEE Transactions on Multimedia},  
           year={2026},
-          volume={},
+          volume={28},
           number={},
-          pages={1-12},
+          pages={17791 - 17803},
           keywords={Modeling;Labeling;Diffusion models;Training;Conferences;Noise reduction;Matrices;Noise;Titanium;Image synthesis;Diffusion models;controllable image generation;continuous scalar conditions},
           doi={10.1109/TMM.2026.3746733}
 }
@@ -25,9 +25,9 @@ If you use this code, please cite
         journal={IEEE Transactions on Multimedia}, 
         title={CCDM: Continuous Conditional Diffusion Models for Image Generation}, 
         year={2026},
-        volume={},
+        volume={28},
         number={},
-        pages={1-13},
+        pages={4360-4372},
         doi={10.1109/TMM.2026.3660128}
 }
 ```
